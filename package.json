@@ -2,7 +2,7 @@
   "name": "SaRe",
   "version": "0.1.0",
   "private": true,
-  "packageManager": "pnpm@11.22.0",
+  "packageManager": "pnpm@12.10.1",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -18,7 +18,9 @@
     "test:storybook": "vitest run --project storybook --passWithNoTests"
   },
   "dependencies": {
+    "@gsap/react": "^2.1.2",
     "clsx": "^2.1.1",
+    "gsap": "^3.15.0",
     "lucide-react": "^0.460.0",
     "next": "16.2.9",
     "next-intl": "^4.13.0",

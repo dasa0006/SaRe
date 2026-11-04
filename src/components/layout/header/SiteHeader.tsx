@@ -1,18 +1,18 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
-import { Menu } from "lucide-react";
-import { useTranslations } from "next-intl";
-import { cn } from "@/lib/utils";
 import { Brand } from "@/components/ui/Brand";
 import { Button } from "@/components/ui/button/Button";
-import { ToggleMode } from "@/components/ui/toggle-mode/ToggleMode";
 import { LocaleSwitcher } from "@/components/ui/locale-switcher/LocaleSwitcher";
-import { mainNavLinks, headerCTAs } from "@/lib/config/navigation";
-import { track } from "@/lib/events";
+import { ToggleMode } from "@/components/ui/toggle-mode/ToggleMode";
 import type { NavLink } from "@/lib/config/navigation";
-import type { HeaderProps } from "./SiteHeader.types";
+import { headerCTAs, mainNavLinks } from "@/lib/config/navigation";
+import { track } from "@/lib/events";
+import { cn } from "@/lib/utils";
+import { Menu } from "lucide-react";
+import { useTranslations } from "next-intl";
+import { useCallback, useEffect, useState } from "react";
 import { MobileDrawer } from "./MobileDrawer";
+import type { HeaderProps } from "./SiteHeader.types";
 
 /**
  * Sticky site header with Brand, navigation links, CTAs, theme toggle,
@@ -81,7 +81,7 @@ export function SiteHeader({
       >
         <div className="site-header-inner">
           {/* Left: Brand */}
-          <div className="site-header-left">
+          <div className="site-header-left opacity-0">
             <Brand href="/" />
           </div>
 

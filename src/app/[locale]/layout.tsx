@@ -70,7 +70,7 @@ export default async function LocaleLayout({
       timeZone={SITE_CONFIG.timezone}
     >
       <ConsentProvider>
-        <SiteHeader />
+        <SiteHeader variant="transparent" />
         <main>{children}</main>
         <SiteFooter />
         <CookieBanner />

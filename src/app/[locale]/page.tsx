@@ -1,7 +1,7 @@
 import Index from "@/components/pages/Index";
 import { JsonLdScripts } from "@/components/seo/JsonLdScripts";
+import { generateStaticParamsForLocales, routing } from "@/i18n/routing";
 import { getPageMetadata } from "@/lib/seo/metadata";
-import { routing, generateStaticParamsForLocales } from "@/i18n/routing";
 import { getTranslations } from "next-intl/server";
 
 export { generateStaticParamsForLocales as generateStaticParams };
