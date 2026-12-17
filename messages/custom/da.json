@@ -77,12 +77,10 @@
       "Let for dig at opdatere",
       "Klare leverancer og tidsplaner"
     ],
-    "price": "Fra 20.000 DKK",
-    "priceNote": "Startende fra",
+    "price": "Pris på forespørgsel",
     "cta": "Start et projekt"
   },
   "StandardServices": {
-    "priceNote": "Startende fra",
     "modernising": {
       "eyebrow": "Modernisering",
       "heading": "En frisk hjemmeside til en træt website.",
@@ -93,7 +91,7 @@
         "Et redigeringssystem, du rent faktisk kan bruge",
         "Ingen tabt SEO, placering eller indhold"
       ],
-      "price": "12.000 DKK"
+      "price": "Pris på forespørgsel"
     },
     "responsiveness": {
       "eyebrow": "Responsivt design",
@@ -105,7 +103,7 @@
         "Trykflader i en størrelse, man kan ramme",
         "Testet på rigtige enheder - ikke kun emulatorer"
       ],
-      "price": "8.000 DKK"
+      "price": "Pris på forespørgsel"
     },
     "language": {
       "eyebrow": "Sprogspecifik tekst",
@@ -117,7 +115,7 @@
         "Korrekte lokale formater og konventioner",
         "Begge sprog forbliver synkroniseret, mens du redigerer"
       ],
-      "price": "5.000 DKK"
+      "price": "Pris på forespørgsel"
     },
     "excel": {
       "eyebrow": "Excel-arbejdsbøger",
@@ -127,24 +125,23 @@
         "Automatiserede, fejlfrie beregninger",
         "Klar struktur, som enhver kan vedligeholde"
       ],
-      "price": "6.000 DKK"
+      "price": "Pris på forespørgsel"
     }
   },
   "AfterCare": {
     "eyebrow": "Efterpleje",
     "badge": "Abonnement",
     "heading": "Din hjemmeside bliver aldrig rigtig færdig.",
-    "problem": "Lanceringsdagen er ikke slutningen. Ting ændrer sig — ny tekst, nye sider, nye idéer. Efterpleje er en løbende aftale, der holder din hjemmeside sund, sikker og hurtig — fra 350 kr. om måneden, med services du tilføjer, efterhånden som dine behov vokser.",
+    "problem": "Lanceringsdagen er ikke slutningen. Ting ændrer sig — ny tekst, nye sider, nye idéer. Efterpleje er en løbende aftale, der holder din hjemmeside sund, sikker og hurtig, med services du tilføjer, efterhånden som dine behov vokser.",
     "features": [
-      "Sikkerhed — sårbarhedsscanning, patches og opdatering af afhængigheder (fra 350 kr./md.)",
+      "Sikkerhed — sårbarhedsscanning, patches og opdatering af afhængigheder",
       "Support — fejlsøgning, akutte fixes og hjælp til deployment",
       "Aktiv optimering — performance, struktur, design og brugeroplevelse",
       "Indholdsændringer inden for din eksisterende struktur",
       "Månedlig rapport — performance, sikkerhedsstatus og oppetid",
       "Driftsovervågning med automatiske nedbrudsalarmer"
     ],
-    "price": "Fra 350 kr.",
-    "priceNote": "per måned",
+    "price": "Pris på forespørgsel",
     "cta": "Sammensæt dit eget abonnement"
   },
   "CaseStudy": {

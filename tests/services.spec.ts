@@ -114,3 +114,29 @@ test.describe("Services page — case study section", () => {
     await expect(contactLink).toHaveAttribute("href", "/da/contact");
   });
 });
+
+test.describe("Services page — pricing", () => {
+  test("shows 'Price on request' instead of example prices (EN)", async ({
+    page,
+  }) => {
+    await page.goto("/services");
+
+    const main = page.getByRole("main");
+
+    await expect(main.getByText("Price on request")).toHaveCount(6);
+    await expect(main).not.toContainText("DKK");
+    await expect(main).not.toContainText("kr.");
+  });
+
+  test("shows 'Pris på forespørgsel' instead of example prices (DA)", async ({
+    page,
+  }) => {
+    await page.goto("/da/services");
+
+    const main = page.getByRole("main");
+
+    await expect(main.getByText("Pris på forespørgsel")).toHaveCount(6);
+    await expect(main).not.toContainText("DKK");
+    await expect(main).not.toContainText("kr.");
+  });
+});

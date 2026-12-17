@@ -11,9 +11,9 @@ import type { WebDevelopmentLeadProps } from "./WebDevelopmentLead.types";
  * sections).
  *
  * Pricing-led rails: an editorial two-column layout. The copy is a left rail
- * (icon tile, eyebrow, heading, problem-first paragraph, CTA); the price is a
- * number-first card on the right (large tabular figure, divider, feature
- * bullets). Composes Heading, Text, and LinkButton primitives. Designed to be
+ * (icon tile, eyebrow, heading, problem-first paragraph, CTA); the price
+ * statement sits in a card on the right (divider, feature bullets). Composes
+ * Heading, Text, and LinkButton primitives. Designed to be
  * wrapped in a `<Section>` that owns the background surface and spacing.
  *
  * Design validated via UI prototype (issue #69, Variant C — pricing-led rails).
@@ -25,7 +25,6 @@ export function WebDevelopmentLead({
   problem,
   features,
   price,
-  priceNote,
   cta,
   ctaHref,
   icon: Icon = Code2,
@@ -61,7 +60,6 @@ export function WebDevelopmentLead({
       </div>
 
       <div className="web-development-lead-card">
-        <span className="web-development-lead-card-note">{priceNote}</span>
         <span className="web-development-lead-card-price">{price}</span>
         <ul className="web-development-lead-features">
           {features.map((feature) => (
