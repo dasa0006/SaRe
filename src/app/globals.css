@@ -1,57 +1,10 @@
 @import "tailwindcss";
-@import "../styles/tokens.css";
-@import "../styles/utilities.css";
-@import "../styles/base.css";
-@import "../styles/components/_button-base.css";
 
-/* Component CSS files are imported here as they are created.
- * No component imports its own CSS. */
-@import "../components/ui/button/Button.css";
-@import "../components/ui/link-button/LinkButton.css";
-@import "../components/ui/text/Text.css";
-@import "../components/ui/heading/Heading.css";
-@import "../components/layout/section/Section.css";
-@import "../components/layout/footer/SiteFooter.css";
-@import "../components/layout/cookie-banner/CookieBanner.css";
-@import "../components/layout/header/SiteHeader.css";
-
-/* Block CSS files */
-@import "../components/blocks/hero/Hero.css";
-@import "../components/blocks/feature-grid/FeatureGrid.css";
-@import "../components/blocks/cta/CTA.css";
-@import "../components/blocks/text-block/TextBlock.css";
-@import "../components/blocks/trust-signals/TrustSignals.css";
-@import "../components/blocks/services-preview/ServicesPreview.css";
-@import "../components/blocks/web-development-lead/WebDevelopmentLead.css";
-@import "../components/blocks/standard-services/StandardServices.css";
-@import "../components/blocks/after-care/AfterCare.css";
-@import "../components/blocks/case-study/CaseStudy.css";
-@import "../components/blocks/founder-spotlights/FounderSpotlights.css";
-@import "../components/blocks/proof-point/ProofPoint.css";
-
-@import "../components/blocks/contact-form/ContactForm.css";
-@import "../components/blocks/brand-marquee/BrandMarquee.css";
-
-/* --- Primitive Tokens ---
- * These are injected into Tailwind's theme system so they are available as
- * utility classes (e.g. `bg-background`, `text-foreground`).
- * Semantic tokens (surface contexts) live in src/styles/tokens.css.
- */
 @theme {
   --color-primary: #3273c7;
   --color-secondary: #b5a55c;
   --color-accent: #b88861;
 
-  /* Font tokens. `--font-roboto` / `--font-roboto-mono` are injected by
-   * next/font on the <html> element via the class names returned from
-   * src/lib/styles/fonts.ts (see src/app/layout.tsx).
-   *
-   * The injection point matters: these tokens are emitted on `:root`, and a
-   * custom property is substituted on the element that *declares* it. If the
-   * injected variables live on <body> instead, `:root` cannot see them, these
-   * tokens resolve to nothing, and `font-sans` / `font-mono` compute to an
-   * empty font-family (falling back to the browser default). Keep the font
-   * class on <html> so the tokens resolve where they are declared. */
   --font-sans: var(--font-roboto);
   --font-mono: var(--font-roboto-mono);
 }
@@ -59,14 +12,4 @@
 body {
   background: var(--color-primary);
   color: white;
-}
-
-@variant dark (&:where(.dark, .dark *));
-
-/* Dark mode overrides for @theme tokens — respond to next-themes .dark
-   class on <html> rather than @media (prefers-color-scheme), keeping the
-   VDOM deterministic during SSR and making the ToggleMode button work. */
-:root.dark {
-  --color-background: #0a0a0a;
-  --color-foreground: #ededed;
 }

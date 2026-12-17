@@ -1,13 +1,11 @@
+import { CookieBanner } from "@/components/layout/cookie-banner/CookieBanner";
+import { ConsentProvider } from "@/components/providers/ConsentProvider";
+import { generateStaticParamsForLocales, routing } from "@/i18n/routing";
+import { SITE_CONFIG } from "@/lib/config/site";
+import { getPageMetadata } from "@/lib/seo/metadata";
 import type { Metadata } from "next";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
-import { getPageMetadata } from "@/lib/seo/metadata";
-import { SITE_CONFIG } from "@/lib/config/site";
-import { routing, generateStaticParamsForLocales } from "@/i18n/routing";
-import { ConsentProvider } from "@/components/providers/ConsentProvider";
-import { SiteHeader } from "@/components/layout/header/SiteHeader";
-import { SiteFooter } from "@/components/layout/footer/SiteFooter";
-import { CookieBanner } from "@/components/layout/cookie-banner/CookieBanner";
 import "../globals.css";
 
 export { generateStaticParamsForLocales as generateStaticParams };
@@ -70,9 +68,11 @@ export default async function LocaleLayout({
       timeZone={SITE_CONFIG.timezone}
     >
       <ConsentProvider>
-        <SiteHeader variant="transparent" />
-        <main>{children}</main>
-        <SiteFooter />
+        {/* <SiteHeader variant="transparent" /> */}
+        <header className="fixed h-15 top-0 z-50 inset-x-0">Header</header>
+        <main className="min-h-svh">{children}</main>
+        {/* <SiteFooter /> */}
+        <footer className="h-svh bg-primary"></footer>
         <CookieBanner />
       </ConsentProvider>
     </NextIntlClientProvider>
