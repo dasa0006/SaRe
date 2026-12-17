@@ -20,12 +20,10 @@ export interface AfterCareProps {
   heading: string;
   /** Problem-first supporting paragraph. */
   problem: string;
-  /** Un-priced add-on feature bullets. */
+  /** Add-on feature bullets. */
   features: string[];
-  /** Base monthly price indicator, e.g. "From 350 DKK". */
+  /** Price statement, e.g. "Price on request". */
   price: string;
-  /** Small label above the price, e.g. "per month". */
-  priceNote: string;
   /** Primary CTA label. */
   cta: string;
   /** Primary CTA destination (locale-relative route). */

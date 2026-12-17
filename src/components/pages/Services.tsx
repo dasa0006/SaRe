@@ -78,14 +78,13 @@ export default function Services() {
           problem={t("problem")}
           features={t.raw("features") as string[]}
           price={t("price")}
-          priceNote={t("priceNote")}
           cta={t("cta")}
           ctaHref={CONTACT}
         />
       </Section>
 
       <Section surface="white">
-        <StandardServices items={services} priceNote={st("priceNote")} />
+        <StandardServices items={services} />
       </Section>
 
       <Section surface="subtle" size="lg">
@@ -97,7 +96,6 @@ export default function Services() {
           problem={ac("problem")}
           features={ac.raw("features") as string[]}
           price={ac("price")}
-          priceNote={ac("priceNote")}
           cta={ac("cta")}
           ctaHref={CONTACT}
         />
