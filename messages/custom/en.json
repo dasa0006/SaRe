@@ -77,12 +77,10 @@
       "Easy for you to update",
       "Clear deliverables and timelines"
     ],
-    "price": "From 20,000 DKK",
-    "priceNote": "Starting from",
+    "price": "Price on request",
     "cta": "Start a project"
   },
   "StandardServices": {
-    "priceNote": "Starting from",
     "modernising": {
       "eyebrow": "Modernising",
       "heading": "A fresh start for a tired website.",
@@ -93,7 +91,7 @@
         "An editor you can actually use",
         "No lost SEO, ranking or content"
       ],
-      "price": "12,000 DKK"
+      "price": "Price on request"
     },
     "responsiveness": {
       "eyebrow": "Responsiveness",
@@ -105,7 +103,7 @@
         "Touch targets sized for real thumbs",
         "Tested on real devices, not just emulators"
       ],
-      "price": "8,000 DKK"
+      "price": "Price on request"
     },
     "language": {
       "eyebrow": "Language copy",
@@ -117,7 +115,7 @@
         "Correct local formats and conventions",
         "Both languages stay in sync as you edit"
       ],
-      "price": "5,000 DKK"
+      "price": "Price on request"
     },
     "excel": {
       "eyebrow": "Excel workbooks",
@@ -127,24 +125,23 @@
         "Automated, error-free calculations",
         "Clear structure anyone can maintain"
       ],
-      "price": "6,000 DKK"
+      "price": "Price on request"
     }
   },
   "AfterCare": {
     "eyebrow": "After-care",
     "badge": "Subscription",
     "heading": "Your website is never really finished.",
-    "problem": "Launch day isn't the end. Things change — new text, new pages, new ideas. After-care is a running plan that keeps your site healthy, secure and fast — from 350 DKK a month, with services you add as your needs grow.",
+    "problem": "Launch day isn't the end. Things change — new text, new pages, new ideas. After-care is a running plan that keeps your site healthy, secure and fast, with services you add as your needs grow.",
     "features": [
-      "Security — vulnerability scanning, patches and dependency updates (from 350 DKK/month)",
+      "Security — vulnerability scanning, patches and dependency updates",
       "Support — troubleshooting, urgent fixes and deployment help",
       "Active optimisation — performance, structure, design and UX",
       "Content changes within your existing structure",
       "Monthly reporting — performance, security status and uptime",
       "Uptime monitoring with automatic downtime alerts"
     ],
-    "price": "From 350 DKK",
-    "priceNote": "per month",
+    "price": "Price on request",
     "cta": "Build your own plan"
   },
   "CaseStudy": {

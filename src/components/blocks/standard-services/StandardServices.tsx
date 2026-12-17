@@ -18,24 +18,19 @@ import type {
  *
  * Editorial-bands treatment (validated via UI prototype, issue #70,
  * Variant A): each service is a full-width horizontal band, copy on the left
- * (icon tile, eyebrow, heading, problem-first paragraph), price and feature
- * bullets on the right. Bands alternate subtle / white surfaces so the page
+ * (icon tile, eyebrow, heading, problem-first paragraph), price statement and
+ * feature bullets on the right. Bands alternate subtle / white surfaces so the page
  * reads as one long editorial rhythm; the Excel section carries the shorter
  * treatment (fewer bullets). Designed to be wrapped in a `<Section>` that
  * owns the outer spacing.
  */
-export function StandardServices({
-  className,
-  items,
-  priceNote,
-}: StandardServicesProps) {
+export function StandardServices({ className, items }: StandardServicesProps) {
   return (
     <div className={cn("standard-services", className)}>
       {items.map((service, index) => (
         <StandardServicesBand
           key={service.id}
           service={service}
-          priceNote={priceNote}
           band={index % 2 === 0 ? "subtle" : "white"}
         />
       ))}
@@ -52,11 +47,9 @@ const SERVICE_ICONS: Record<string, ComponentType<{ className?: string }>> = {
 
 function StandardServicesBand({
   service,
-  priceNote,
   band,
 }: {
   service: StandardService;
-  priceNote: string;
   band: "subtle" | "white";
 }) {
   const Icon = SERVICE_ICONS[service.id];
@@ -82,7 +75,6 @@ function StandardServicesBand({
       </div>
 
       <div className="standard-services-card">
-        <span className="standard-services-price-note">{priceNote}</span>
         <span className="standard-services-price">{service.price}</span>
         <ul className="standard-services-features">
           {service.features.map((feature) => (

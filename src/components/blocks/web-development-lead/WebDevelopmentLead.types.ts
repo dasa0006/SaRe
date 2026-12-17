@@ -13,10 +13,8 @@ export interface WebDevelopmentLeadProps {
   problem: string;
   /** Feature bullets. */
   features: string[];
-  /** Starting-price indicator, e.g. "From 20,000 DKK". */
+  /** Price statement, e.g. "Price on request". */
   price: string;
-  /** Small label above the price, e.g. "Starting from". */
-  priceNote: string;
   /** Primary CTA label. */
   cta: string;
   /** Primary CTA destination (locale-relative route). */

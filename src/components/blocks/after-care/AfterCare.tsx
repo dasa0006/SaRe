@@ -25,7 +25,6 @@ export function AfterCare({
   problem,
   features,
   price,
-  priceNote,
   cta,
   ctaHref,
   icon: Icon = ShieldCheck,
@@ -56,7 +55,6 @@ export function AfterCare({
 
       <div className="after-care-card">
         <span className="after-care-badge">{badge}</span>
-        <span className="after-care-card-note">{priceNote}</span>
         <span className="after-care-card-price">{price}</span>
         <ul className="after-care-features">
           {features.map((feature) => (

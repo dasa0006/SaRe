@@ -87,14 +87,6 @@
     color: var(--text-on-accent);
   }
 
-  .after-care-card-note {
-    font-size: 0.8125rem;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    opacity: 0.6;
-  }
-
   .after-care-card-price {
     margin: 0;
     font-size: 2.5rem;
@@ -107,9 +99,7 @@
   /* Keep muted labels readable (AA contrast) on dark/accent surfaces, where
    * muting the inherited light text would fall below 4.5:1. */
   .after-care[data-surface="dark"] .after-care-eyebrow,
-  .after-care[data-surface="dark"] .after-care-card-note,
-  .after-care[data-surface="accent"] .after-care-eyebrow,
-  .after-care[data-surface="accent"] .after-care-card-note {
+  .after-care[data-surface="accent"] .after-care-eyebrow {
     opacity: 1;
   }
 

@@ -10,7 +10,7 @@ export interface StandardService {
   problem: string;
   /** Feature bullets. */
   features: string[];
-  /** Starting-price indicator, e.g. "12,000 DKK". */
+  /** Price statement, e.g. "Price on request". */
   price: string;
 }
 
@@ -20,6 +20,4 @@ export interface StandardServicesProps {
   className?: string;
   /** The standard services, in display order: modernising, responsiveness, language, excel. */
   items: StandardService[];
-  /** Small label above each price, e.g. "Starting from". */
-  priceNote: string;
 }

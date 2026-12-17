@@ -1,7 +1,6 @@
 import type { StandardServicesProps } from "./StandardServices.types";
 
 export const mockStandardServicesProps: StandardServicesProps = {
-  priceNote: "Starting from",
   items: [
     {
       id: "modernising",
@@ -15,7 +14,7 @@ export const mockStandardServicesProps: StandardServicesProps = {
         "An editor you can actually use",
         "No lost SEO, ranking or content",
       ],
-      price: "12,000 DKK",
+      price: "Price on request",
     },
     {
       id: "responsiveness",
@@ -29,7 +28,7 @@ export const mockStandardServicesProps: StandardServicesProps = {
         "Touch targets sized for real thumbs",
         "Tested on real devices, not just emulators",
       ],
-      price: "8,000 DKK",
+      price: "Price on request",
     },
     {
       id: "language",
@@ -43,7 +42,7 @@ export const mockStandardServicesProps: StandardServicesProps = {
         "Correct local formats and conventions",
         "Both languages stay in sync as you edit",
       ],
-      price: "5,000 DKK",
+      price: "Price on request",
     },
     {
       id: "excel",
@@ -55,7 +54,7 @@ export const mockStandardServicesProps: StandardServicesProps = {
         "Automated, error-free calculations",
         "Clear structure anyone can maintain",
       ],
-      price: "6,000 DKK",
+      price: "Price on request",
     },
   ],
 };
